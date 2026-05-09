@@ -1,0 +1,331 @@
+==============================
+1 MONTH PROJECT ROADMAP
+Nutrition Website Project
+==============================
+
+MAIN GOAL
+----------
+Build and publish a real Nutrition Website for my uncle using:
+- FastAPI
+- MySQL
+- Git/GitHub
+
+Focus:
+- Small daily progress
+- Consistency
+- One project only
+
+
+==============================
+TECH STACK
+==============================
+
+Backend:
+- FastAPI
+
+Database:
+- MySQL
+
+Frontend:
+- HTML
+- CSS
+- Bootstrap
+- Basic JavaScript
+
+Version Control:
+- Git
+- GitHub
+
+Hosting:
+- GitHub Pages (Frontend)
+- Render (Backend)
+
+
+==============================
+PROJECT FEATURES
+==============================
+
+Public Pages:
+- Home
+- About
+- Services
+- Contact
+
+Main Features:
+- Nutrition articles
+- Health tips
+- Contact form
+- Appointment request form
+
+Admin Features:
+- Add article
+- Edit article
+- Delete article
+
+
+==============================
+DATABASE TABLES
+==============================
+
+1. users
+- admin login
+
+2. articles
+- nutrition posts
+
+3. contacts
+- contact form submissions
+
+4. appointments
+- appointment requests
+
+
+==============================
+PROJECT FOLDER STRUCTURE
+==============================
+
+nutrition-website/
+
+│
+├── backend/
+│   ├── main.py
+│   ├── routes/
+│   ├── models/
+│   ├── database/
+│   ├── schemas/
+│   └── utils/
+│
+├── frontend/
+│   ├── index.html
+│   ├── about.html
+│   ├── services.html
+│   ├── css/
+│   ├── js/
+│   └── assets/
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+
+
+==============================
+IMPORTANT RULES
+==============================
+
+RULE 1:
+Only ONE project for this month.
+
+RULE 2:
+Do NOT learn many technologies together.
+
+ONLY focus on:
+- FastAPI
+- MySQL
+- Git/GitHub
+
+RULE 3:
+Do very small tasks daily.
+
+Bad Example:
+❌ Build authentication
+
+Good Example:
+✅ Create login API
+
+RULE 4:
+Finish one task completely before starting another.
+
+RULE 5:
+Even on bad days, work at least 20 minutes.
+
+
+==============================
+WEEK 1
+SETUP & FOUNDATION
+==============================
+
+DAY 1
+------
+- Create project folder
+- Create backend folder
+- Create frontend folder
+
+DAY 2
+------
+- Initialize Git
+- Create GitHub repository
+- Push initial project structure
+
+DAY 3
+------
+- Install FastAPI
+- Create FastAPI hello world app
+- Run server successfully
+
+DAY 4
+------
+- Install MySQL connector
+- Connect FastAPI with MySQL
+
+DAY 5
+------
+- Create database
+- Create users table
+
+DAY 6
+------
+- Create articles table
+- Create contacts table
+- Create appointments table
+
+DAY 7
+------
+- Test insert query
+- Test fetch query
+- Push updates to GitHub
+
+
+==============================
+WEEK 2
+BACKEND DEVELOPMENT
+==============================
+
+DAY 8
+------
+- Create article model/schema
+
+DAY 9
+------
+- Create add article API
+
+DAY 10
+-------
+- Create get articles API
+
+DAY 11
+-------
+- Create update article API
+
+DAY 12
+-------
+- Create delete article API
+
+DAY 13
+-------
+- Create contact form API
+
+DAY 14
+-------
+- Create appointment request API
+
+
+==============================
+WEEK 3
+FRONTEND DEVELOPMENT
+==============================
+
+DAY 15
+-------
+- Create home page UI
+
+DAY 16
+-------
+- Create about page
+
+DAY 17
+-------
+- Create services page
+
+DAY 18
+-------
+- Create articles section UI
+
+DAY 19
+-------
+- Create contact form UI
+
+DAY 20
+-------
+- Connect frontend with backend APIs
+
+DAY 21
+-------
+- Testing and bug fixing
+
+
+==============================
+WEEK 4
+POLISH & DEPLOYMENT
+==============================
+
+DAY 22
+-------
+- Improve UI design
+- Improve spacing/layout
+
+DAY 23
+-------
+- Add frontend validation
+
+DAY 24
+-------
+- Create admin login
+
+DAY 25
+-------
+- Protect admin routes
+
+DAY 26
+-------
+- Setup environment variables
+
+DAY 27
+-------
+- Final backend testing
+
+DAY 28
+-------
+- Deploy backend
+
+DAY 29
+-------
+- Deploy frontend
+
+DAY 30
+-------
+- Final testing
+- GitHub cleanup
+- Update README
+- Project completion
+
+
+==============================
+DAILY WORK METHOD
+==============================
+
+Before sleeping:
+Write ONLY tomorrow’s task.
+
+Example:
+Tomorrow:
+Create contact form API
+
+NOT:
+❌ Learn backend
+❌ Improve coding
+
+Keep tasks very small and clear.
+
+
+==============================
+FINAL GOAL AFTER 1 MONTH
+==============================
+
+By the end of this month I should have:
+- One real backend project
+- Better FastAPI knowledge
+- Better MySQL knowledge
+- GitHub project
+- Hosted website
+- Better consistency
+- Real project experience
